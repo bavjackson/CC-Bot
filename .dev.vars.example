@@ -1,0 +1,7 @@
+# Copy to .dev.vars and fill in your DEVELOPMENT Discord app's values.
+# Used by `npm run dev` (local worker) and `npm run register:dev`.
+DISCORD_APPLICATION_ID=
+DISCORD_PUBLIC_KEY=
+DISCORD_TOKEN=
+# Optional: register dev commands to one test server so they update instantly
+DISCORD_TEST_GUILD_ID=

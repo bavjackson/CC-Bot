@@ -1,0 +1,4 @@
+# Copy to .prod.vars and fill in your PRODUCTION Discord app's values.
+# Only used by `npm run register:prod`; the deployed worker reads Wrangler secrets.
+DISCORD_APPLICATION_ID=
+DISCORD_TOKEN=
