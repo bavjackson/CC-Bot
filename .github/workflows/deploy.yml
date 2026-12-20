@@ -25,7 +25,7 @@ jobs:
     needs: check
     runs-on: ubuntu-latest
     # Holds the production Discord secrets.
-    environment: production
+    environment: prod
     concurrency:
       group: deploy-production
       cancel-in-progress: false
