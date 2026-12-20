@@ -8,7 +8,9 @@ const {
 } = process.env;
 
 if (!appId || !token) {
-  console.error("DISCORD_APPLICATION_ID and DISCORD_TOKEN must be set");
+  console.error(
+    "DISCORD_APPLICATION_ID and DISCORD_TOKEN must be set (in .dev.vars locally, or as environment secrets in CI)",
+  );
   process.exit(1);
 }
 

@@ -1,19 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Top level = production (deploys as "cc-bot").
   "name": "cc-bot",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
   "observability": { "enabled": true },
-
-  // Secrets are set per environment and are not shared:
-  //   npx wrangler secret put <NAME>             (production)
-  //   npx wrangler secret put <NAME> --env dev   (development)
-  // Names: DISCORD_PUBLIC_KEY, DISCORD_APPLICATION_ID, DISCORD_TOKEN
-  "env": {
-    "dev": {
-      // Deploys as a separate Worker: https://cc-bot-dev.<subdomain>.workers.dev
-      "name": "cc-bot-dev"
-    }
-  }
 }
