@@ -19,11 +19,7 @@ const body = commands.map((c) => c.data);
 
 try {
   const registered = guildId
-    ? await api.applicationCommands.bulkOverwriteGuildCommands(
-        appId,
-        guildId,
-        body,
-      )
+    ? await api.applicationCommands.bulkOverwriteGuildCommands(appId, guildId, body)
     : await api.applicationCommands.bulkOverwriteGlobalCommands(appId, body);
   console.log(
     `Registered ${registered.length} command(s) ${guildId ? `to guild ${guildId}` : "globally"}.`,

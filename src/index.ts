@@ -1,11 +1,11 @@
 import {
+  type APIChatInputApplicationCommandInteraction,
+  type APIInteraction,
+  type APIInteractionResponse,
   ApplicationCommandType,
   InteractionResponseType,
   InteractionType,
   MessageFlags,
-  type APIChatInputApplicationCommandInteraction,
-  type APIInteraction,
-  type APIInteractionResponse,
 } from "discord-api-types/v10";
 import { verifyKey } from "discord-interactions";
 import { createApi } from "./api.ts";

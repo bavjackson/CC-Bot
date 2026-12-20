@@ -1,9 +1,9 @@
 import type { API } from "@discordjs/core/http-only";
 import {
-  ApplicationCommandOptionType,
-  InteractionResponseType,
   type APIChatInputApplicationCommandInteraction,
   type APIInteractionResponse,
+  ApplicationCommandOptionType,
+  InteractionResponseType,
   type RESTPostAPIChatInputApplicationCommandsJSONBody,
 } from "discord-api-types/v10";
 import type { Env } from "./env.ts";
